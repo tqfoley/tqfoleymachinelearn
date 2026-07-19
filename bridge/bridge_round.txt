@@ -1,0 +1,143 @@
+=================== THE DEAL ====================
+Dealer: North.  Vulnerability: none.  Seed: 20260719.
+
+North (10 HCP):
+  S: A K 10 8 7 4 3
+  H: K 10 9
+  D: 5 3
+  C: 8
+
+East (8 HCP):
+  S: -
+  H: A 4 3
+  D: A 6 4 2
+  C: 9 7 6 5 4 2
+
+South (12 HCP):
+  S: Q 6 5
+  H: Q 8 7 5
+  D: J 10 7
+  C: A K 3
+
+West (10 HCP):
+  S: J 9 2
+  H: J 6 2
+  D: K Q 9 8
+  C: Q J 10
+
+=================== BIDDING =====================
+North : Pass  (10 HCP)
+East  : Pass  (8 HCP)
+South : 1H    (12 HCP, 4 Hearts)
+West  : Pass  (10 HCP)
+North : 2H    (10 HCP, 3-card support for partner's Hearts)
+East  : Pass  (8 HCP)
+South : 3H    (12 HCP, 4-card support for partner's Hearts)
+West  : Pass  (10 HCP)
+North : Pass  (10 HCP)
+East  : Pass  (8 HCP)
+
+Final auction:
+  North   East    South   West   
+  Pass    Pass    1H      Pass   
+  2H      Pass    3H      Pass   
+  Pass    Pass   
+
+==================== PLAY =======================
+Contract: 3H by South (trumps: Hearts)
+North is dummy; West leads.
+
+Trick 1 (West leads):
+  West  plays 8D
+  North plays 3D
+  East  plays 2D
+  South plays 10D
+  -> won by South   (tricks: N/S 1, E/W 0)
+
+Trick 2 (South leads):
+  South plays 3C
+  West  plays 10C
+  North plays 8C
+  East  plays 2C
+  -> won by West   (tricks: N/S 1, E/W 1)
+
+Trick 3 (West leads):
+  West  plays 9D
+  North plays 5D
+  East  plays 4D
+  South plays JD
+  -> won by South   (tricks: N/S 2, E/W 1)
+
+Trick 4 (South leads):
+  South plays 5S
+  West  plays 9S
+  North plays 10S
+  East  plays 3H
+  -> won by East   (tricks: N/S 2, E/W 2)
+
+Trick 5 (East leads):
+  East  plays 4C
+  South plays KC
+  West  plays JC
+  North plays 3S
+  -> won by South   (tricks: N/S 3, E/W 2)
+
+Trick 6 (South leads):
+  South plays 6S
+  West  plays JS
+  North plays KS
+  East  plays 4H
+  -> won by East   (tricks: N/S 3, E/W 3)
+
+Trick 7 (East leads):
+  East  plays 5C
+  South plays AC
+  West  plays QC
+  North plays 4S
+  -> won by South   (tricks: N/S 4, E/W 3)
+
+Trick 8 (South leads):
+  South plays 7D
+  West  plays QD
+  North plays 9H
+  East  plays 6D
+  -> won by North   (tricks: N/S 5, E/W 3)
+
+Trick 9 (North leads):
+  North plays 7S
+  East  plays AH
+  South plays QS
+  West  plays 2S
+  -> won by East   (tricks: N/S 5, E/W 4)
+
+Trick 10 (East leads):
+  East  plays 6C
+  South plays 5H
+  West  plays 6H
+  North plays 10H
+  -> won by North   (tricks: N/S 6, E/W 4)
+
+Trick 11 (North leads):
+  North plays 8S
+  East  plays 7C
+  South plays 7H
+  West  plays JH
+  -> won by West   (tricks: N/S 6, E/W 5)
+
+Trick 12 (West leads):
+  West  plays KD
+  North plays KH
+  East  plays AD
+  South plays 8H
+  -> won by North   (tricks: N/S 7, E/W 5)
+
+Trick 13 (North leads):
+  North plays AS
+  East  plays 9C
+  South plays QH
+  West  plays 2H
+  -> won by South   (tricks: N/S 8, E/W 5)
+
+=================== RESULT ======================
+Contract 3H by South: took 8 of the 9 tricks needed - down 1.
+Score:  N/S -50   E/W +50
